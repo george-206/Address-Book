@@ -10,7 +10,7 @@ This project was created as part of my programming practice to improve my skills
 -  Save and load contacts (persistent storage)
  ## How to Run
 1. Clone this repository:
-   git clone https://github.com/george-206/address-book-app.git
+   git clone https://github.com/george-206/Address-Book
 2. Open the project in Visual Studio or VS Code.
 3. Build and run:
    dotnet run
