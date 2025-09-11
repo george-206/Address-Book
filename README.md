@@ -8,7 +8,9 @@ This project was created as part of my programming practice to improve my skills
 -  Update existing contact information
 -  Delete contacts
 -  Save and load contacts (persistent storage)
--  ## How to Run
+ ## How to Run
 1. Clone this repository:
-   ```bash
    git clone https://github.com/george-206/address-book-app.git
+2. Open the project in Visual Studio or VS Code.
+3. Build and run:
+   dotnet run
