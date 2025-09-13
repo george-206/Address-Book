@@ -35,7 +35,8 @@ while (true)
     }
     else if (input is "5")
     {
-        string path = "E:\\Projects\\AddressBook\\Contacts.txt";
+        Console.WriteLine("Enter the file path:");
+        string path = Console.ReadLine();
         StreamWriter sw = new StreamWriter(path);
         foreach (Person p in persons)
         {
@@ -54,7 +55,7 @@ while (true)
 {
     for (int i = 0; i < persons.Count; i++)
     {
-        string firstName = persons[i].Name.ToLower(); // george peter
+        string firstName = persons[i].Name.ToLower(); 
         for (int j = i+1; j < persons.Count; j++)
         {   
             string secondName = persons[j].Name.ToLower();
@@ -235,3 +236,4 @@ static void Edit(List<Person> persons)
 }
 
    
+
